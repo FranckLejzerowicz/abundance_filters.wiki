@@ -1,4 +1,4 @@
-## "Abundance filter simple" module
+# "Abundance filter simple" module
 
 ### Simplest abundance filter
 
@@ -9,9 +9,9 @@ It can perform _sample-wise_ or _dataset-wise_, by comparing the input table abu
 
 #### Input
 
-* Tab-separated file containing a matrix of floating or interger numbers. The table may or may not contain a header line with samples names and/or OTU-specific information (see [below](#Input-table-formatting-options)).
+* Tab-separated file containing a matrix of floating or interger numbers. The table may or may not contain a header line with samples names and/or OTU-specific information (see [below](#Input table formatting options)).
 
-###### example 1
+##### example 1
 
 | OTU | Taxonomy| Hg_100ppm | Hg_1ppm | Cr_100ppm | Cr_1ppm | Control |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
@@ -20,7 +20,7 @@ OTU_2 | Bacteria | 1 | 1 | 1 | 10 | 10 |
 OTU_3 | Eukaryota | 0 | 1 | 0 | 1 | 0 |  
 OTU_4 | Sloth | 0 | 0 | 0 | 0 | 1 |  
 
-###### example 2
+##### example 2
 
 | :---: | :---: | :---: | :---: | :---: |
 | 0 | 0 | 100 | 100 | 1000 |
