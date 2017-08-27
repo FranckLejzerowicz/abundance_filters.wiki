@@ -36,7 +36,7 @@ Conversly, the output statistics file name will be the output table name appende
 By default, sample-wise filtering is applied, where each OTU is removed from a sample if it does not reach the threshold in that sample. Corresponds to option ```--sum``` in the [stand alone version](https://github.com/FranckLejzerowicz/abundance_filters)
 
 ##### Additional options
-* Regex to select samples by name: More than one regulart expression can be used and all samples matching at least one of the regex will be selected. For mutliple regex selection, spearated the regex entries using a simple space.
+* **Regex to select samples by name**: More than one regulart expression can be used and all samples matching at least one of the regex will be selected. For mutliple regex selection, spearated the regex entries using a simple space.
 
 ##### Input table formatting options
 
