@@ -1,6 +1,6 @@
 # "Abundance filter simple" module
 
-This is a help page for a module of the **Amplicon analysis pipeline** written by Yoann Dufresne.
+This is a help page for a module of the **Amplicon analysis pipeline** written by Yoann Dufresne at the [University of Geneva](https://genev.unige.ch/research/laboratory/Jan-Pawlowski)
 The pipeline is available [here](https://github.com/yoann-dufresne/amplicon_pipeline), where it is explained [How to write a new module](https://github.com/yoann-dufresne/amplicon_pipeline/wiki/How-to-write-a-new-module) by yourself.
 
 ### Simplest abundance filter
@@ -60,5 +60,5 @@ Options
 Output table
 | OTU | Taxonomy| Hg_100ppm | Hg_1ppm | Cr_100ppm | Cr_1ppm | Control |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-OTU_1 | Bacteria | 0 | 0 | 100 | 100 | 1000 |
-OTU_2 | Bacteria | 0 | 0 | 0 | 10 | 10 |  
+| OTU_1 | Bacteria | 0 | 0 | 100 | 100 | 1000 |
+| OTU_2 | Bacteria | 0 | 0 | 0 | 10 | 10 |
