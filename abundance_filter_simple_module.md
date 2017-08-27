@@ -22,21 +22,21 @@ It can perform _sample-wise_ or _dataset-wise_, by comparing the input table abu
 
 ##### example 2
 
-<table style="text-align: center;">
-    <tr>
+<table>
+    <tr style="text-align: center;">
       <td>0</td>
       <td>0</td>
       <td>100</td>
       <td>100</td>
       <td>100</td>
     </tr>
-    <tr>
+    <tr style="text-align: center;">
       <td>1</td>
       <td>1</td>
       <td>1</td>
       <td>10</td>
       <td>10</td>
-    </tr>
+    </tr style="text-align: center;">
     <tr>
       <td>0</td>
       <td>1</td>
@@ -44,7 +44,7 @@ It can perform _sample-wise_ or _dataset-wise_, by comparing the input table abu
       <td>1</td>
       <td>0</td>
     </tr>
-    <tr>
+    <tr style="text-align: center">
       <td>0</td>
       <td>0</td>
       <td>0</td>
