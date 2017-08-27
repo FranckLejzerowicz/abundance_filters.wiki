@@ -46,10 +46,10 @@ By default, sample-wise filtering is applied, where each OTU is removed from a s
 
 ##### Input table formatting options
 
-Additional option from the ```More options`` button allows user to specify some table format aspects.
+Additional option from the ```More options``` button allows user to specify some table format aspects.
 The input table may or may not contain a header line. User may specify whether a header line is present by actiating the option ```--head```, otherwise this will be evaluated automatically.
 The input tale may or may not contain meta-data about for each OTU, in the form of additional, left-hand side columns. If there is no header line, the samples columns w
-User may specify whether row meta-data is present using the option ````-meta````which take a number as argument for the number of meta-data columns, otherwise this will also be evaluated automatically,
+User may specify whether row meta-data is present using the option ```-meta```which take a number as argument for the number of meta-data columns, otherwise this will also be evaluated automatically,
 
 ### Usage examples
 
