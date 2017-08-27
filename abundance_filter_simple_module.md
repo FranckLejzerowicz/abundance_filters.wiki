@@ -22,12 +22,12 @@ It can perform _sample-wise_ or _dataset-wise_, by comparing the input table abu
 
 ##### example 2
 
-<table style= th:empty {
+<table style="th:empty {
   font-size: 0px;
   margin: 0;
   padding: 0;
   border: 0;
-}
+}"
 >
 
 | 0 | 0 | 100 | 100 | 1000 |
