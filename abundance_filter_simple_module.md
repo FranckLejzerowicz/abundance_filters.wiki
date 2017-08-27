@@ -24,6 +24,7 @@ It can perform _sample-wise_ or _dataset-wise_, by comparing the input table abu
 
 <table style="font-size: 0px; margin: 0; padding: 0; border: 0;">
 
+| :---: | :---: | :---: | :---: | :---: |
 | 0 | 0 | 100 | 100 | 1000 |
 | 1 | 1 | 1 | 10 | 10 |
 | 0 | 1 | 0 | 1 | 0 |
