@@ -41,32 +41,21 @@ By default, sample-wise filtering is applied, where each OTU is removed from a s
 ##### Input table formatting options
 
 Additional option from the ```More options``` button allows user to specify some table format aspects.
-The input table may or may not contain a header line. User may specify whether a header line is present by actiating the option ```--head```, otherwise this will be evaluated automatically.
-The input tale may or may not contain meta-data about for each OTU, in the form of additional, left-hand side columns. If there is no header line, the samples columns w
-User may specify whether row meta-data is present using the option ```-meta```which take a number as argument for the number of meta-data columns, otherwise this will also be evaluated automatically,
 
-### Usage examples
+* **Header line**: The input table may or may not contain a header line. User may specify whether a header line is present by actiating the option ```--head```, otherwise this will be evaluated automatically. If there is no header, a header line will be added with data columns names starting by **Sample#1**.
+* **Non-numeric columns in table**: The input tale may or may not contain meta-data about for each OTU, in the form of additional, left-hand side columns. User may specify whether row meta-data is present using the option ```-meta```which take a number as argument for the number of meta-data columns, otherwise this will also be evaluated automatically.
 
-Using the table from the above [example](#example) and the following options, the following table will be obtained.
+### Usage example
 
-**Options** 
+Example based on the above [example table](#example).
 
+Options
 * ```Abundance threshold``` => 1
 * ```Apply across samples``` => activated
 * ```Regex to select samples by name``` => (none)
 
-**Output table** 
-
+Output table
 | OTU | Taxonomy| Hg_100ppm | Hg_1ppm | Cr_100ppm | Cr_1ppm | Control |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 OTU_1 | Bacteria | 0 | 0 | 100 | 100 | 1000 |
 OTU_2 | Bacteria | 0 | 0 | 0 | 10 | 10 |  
-
-**Options** 
-
-* ```Abundance threshold``` => 1
-* ```Apply across samples``` => activated
-* ```Regex to select samples by name``` => Hg
-
-**Output table** 
-
