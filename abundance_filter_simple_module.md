@@ -9,7 +9,7 @@ It can perform _sample-wise_ or _dataset-wise_, by comparing the input table abu
 
 #### Input
 
-* Tab-separated file containing a matrix of floating or interger numbers. The table may or may not contain a header line with samples names and/or OTU-specific information (see [below](#Input-tabl--formatting-options)).
+* Tab-separated file containing a matrix of floating or interger numbers. The table may or may not contain a header line with samples names and/or OTU-specific information (see [below](#Input-table-formatting-options)).
 
 ##### example 1
 
