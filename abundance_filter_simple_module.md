@@ -23,34 +23,36 @@ It can perform _sample-wise_ or _dataset-wise_, by comparing the input table abu
 ##### example 2
 
 <table>
-    <tr style="text-align: center;">
-      <td>0</td>
-      <td>0</td>
-      <td>100</td>
-      <td>100</td>
-      <td>100</td>
-    </tr>
-    <tr style="text-align: center;">
-      <td>1</td>
-      <td>1</td>
-      <td>1</td>
-      <td>10</td>
-      <td>10</td>
-    </tr style="text-align: center;">
+  <tbody>
     <tr>
       <td>0</td>
+      <td>0</td>
+      <td>100</td>
+      <td>100</td>
+      <td>100</td>
+    </tr>
+    <tr>
+      <td>1</td>
+      <td>1</td>
+      <td>1</td>
+      <td>10</td>
+      <td>10</td>
+    </tr>
+    <tr style="text-align: center;">
+      <td>0</td>
       <td>1</td>
       <td>0</td>
       <td>1</td>
       <td>0</td>
     </tr>
-    <tr style="text-align: center">
+    <tr>
       <td>0</td>
       <td>0</td>
       <td>0</td>
       <td>0</td>
-      <td>1</td>
+      <td style="text-align: center;">1</td>
     </tr>
+  </tbody>
 </table>
 
 #### Outputs
