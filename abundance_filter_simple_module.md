@@ -11,7 +11,7 @@ It can perform _sample-wise_ or _dataset-wise_, by comparing the input table abu
 
 * Tab-separated file containing a matrix of floating or interger numbers. The table may or may not contain a header line with samples names and/or OTU-specific information (see [below](#input-table-formatting-options)).
 
-##### example 1
+##### example
 
 | OTU | Taxonomy| Hg_100ppm | Hg_1ppm | Cr_100ppm | Cr_1ppm | Control |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
@@ -20,45 +20,10 @@ It can perform _sample-wise_ or _dataset-wise_, by comparing the input table abu
 | OTU_3 | Eukaryota | 0 | 1 | 0 | 1 | 0 |
 | OTU_4 | Sloth | 0 | 0 | 0 | 0 | 1 |
 
-##### example 2
-
-<table style="text-align: center;">
-  <tbody style="text-align: center;">
-    <tr>
-      <td>0</td>
-      <td>0</td>
-      <td>100</td>
-      <td>100</td>
-      <td>100</td>
-    </tr>
-    <tr>
-      <td>1</td>
-      <td>1</td>
-      <td>1</td>
-      <td>10</td>
-      <td>10</td>
-    </tr>
-    <tr>
-      <td>0</td>
-      <td>1</td>
-      <td>0</td>
-      <td>1</td>
-      <td>0</td>
-    </tr>
-    <tr>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>1</td>
-    </tr>
-  </tbody>
-</table>
-
 #### Outputs
 
 By default, the output table name will be the input table name appended with labels indicating the filtering parameters. The output file name can be changed by the user.
-Conversly, the output statistics file name will be the output table name appended with a ```_stats.tsv`` extension. The statistics output file name can not be changed by the user for file traceability reason.
+Conversly, the output statistics file name will be the output table name appended with a ```_stats.tsv``` extension. The statistics output file name can not be changed by the user for file traceability reason.
 
 * Filtered output table: The table will be in the same format as the input table, except if no header line with sample names was present. In this case, a header line will be added to name samples starting by ```Sample#1```. Filtered OTUs that did not reach th abunadnce threshold do not appear in the output table with zero counts.
 * Descriptive statistics about filtering:
@@ -80,7 +45,7 @@ User may specify whether row meta-data is present using the option ```-meta```wh
 
 ### Usage examples
 
-Using the table from [example 1](#example-1) and the following options, the following table will be obtained.
+Using the table from the above [example](#example) and the following options, the following table will be obtained.
 
 **Options** 
 
