@@ -22,8 +22,12 @@ It can perform _sample-wise_ or _dataset-wise_, by comparing the input table abu
 
 ##### example 2
 
-<table style="text-align: center;">
-  <tbody>
+<>
+
+</>
+
+<table>
+  <tbody style="text-align: center;">
     <tr>
       <td>0</td>
       <td>0</td>
