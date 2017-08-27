@@ -44,7 +44,7 @@ By default, sample-wise filtering is applied, where each OTU is removed from a s
 ##### Additional options
 * Regex to select samples by name: More than one regulart expression can be used and all samples matching at least one of the regex will be selected. For mutliple regex selection, spearated the regex entries using a simple space.
 
-###### Input table formatting options
+##### Input table formatting options
 
 Additional option from the ```More options`` button allows user to specify some table format aspects.
 The input table may or may not contain a header line. User may specify whether a header line is present by actiating the option ```--head```, otherwise this will be evaluated automatically.
@@ -54,10 +54,12 @@ User may specify whether row meta-data is present using the option ````-meta````
 ### Usage examples
 
 Using the table from [example 1](#example-1) and the following options, the following table will be obtained.
+
 **Options** 
-```Abundance threshold``` => 1
-```Apply across samples``` => activated
-```Regex to select samples by name``` => (none)
+
+* ```Abundance threshold``` => 1
+* ```Apply across samples``` => activated
+* ```Regex to select samples by name``` => (none)
 
 **Output table** 
 
