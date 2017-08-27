@@ -58,6 +58,7 @@ Options
 * ```Regex to select samples by name``` => (none)
 
 Output table
+
 | OTU | Taxonomy| Hg_100ppm | Hg_1ppm | Cr_100ppm | Cr_1ppm | Control |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | OTU_1 | Bacteria | 0 | 0 | 100 | 100 | 1000 |
