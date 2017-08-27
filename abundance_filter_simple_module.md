@@ -15,10 +15,10 @@ It can perform _sample-wise_ or _dataset-wise_, by comparing the input table abu
 
 | OTU | Taxonomy| Hg_100ppm | Hg_1ppm | Cr_100ppm | Cr_1ppm | Control |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-OTU_1 | Bacteria | 0 | 0 | 100 | 100 | 1000 |
-OTU_2 | Bacteria | 1 | 1 | 1 | 10 | 10 |  
-OTU_3 | Eukaryota | 0 | 1 | 0 | 1 | 0 |  
-OTU_4 | Sloth | 0 | 0 | 0 | 0 | 1 |  
+| OTU_1 | Bacteria | 0 | 0 | 100 | 100 | 1000 |
+| OTU_2 | Bacteria | 1 | 1 | 1 | 10 | 10 |
+| OTU_3 | Eukaryota | 0 | 1 | 0 | 1 | 0 |
+| OTU_4 | Sloth | 0 | 0 | 0 | 0 | 1 |
 
 ##### example 2
 
