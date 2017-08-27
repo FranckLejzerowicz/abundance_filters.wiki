@@ -48,9 +48,23 @@ Additional option from the ```More options``` button allows user to specify some
 * **Header line**: The input table may or may not contain a header line. User may specify whether a header line is present by actiating the option ```--head```, otherwise this will be evaluated automatically. If there is no header, a header line will be added with data columns names starting by **Sample#1**.
 * **Non-numeric columns in table**: The input tale may or may not contain meta-data about for each OTU, in the form of additional, left-hand side columns. User may specify whether row meta-data is present using the option ```-meta```which take a number as argument for the number of meta-data columns, otherwise this will also be evaluated automatically.
 
-### Usage example
+### Usage examples
 
-Example based on the above [example table](#example).
+Examples based on the above [example table](#example).
+
+Options
+* ```Abundance threshold``` => 1
+* ```Apply across samples``` => inactivated
+* ```Regex to select samples by name``` => (none)
+
+Output table
+
+| OTU | Taxonomy| Hg_100ppm | Hg_1ppm | Cr_100ppm | Cr_1ppm | Control |
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| OTU_1 | Bacteria | 0 | 0 | 100 | 100 | 1000 |
+| OTU_2 | Bacteria | 0 | 0 | 0 | 10 | 10 
+| OTU_3 | Eukaryota | 0 | [1 -> removed] | 0 | [1 -> removed] | 0 | **==> OTU removed**
+| OTU_4 | Sloth | 0 | 0 | 0 | 0 | [1 -> removed] | **==> OTU removed**
 
 Options
 * ```Abundance threshold``` => 1
@@ -59,7 +73,9 @@ Options
 
 Output table
 
-| OTU | Taxonomy| Hg_100ppm | Hg_1ppm | Cr_100ppm | Cr_1ppm | Control |
+| OTU | Taxonomy| Hg_100ppm | Hg_1ppm | Cr_100ppm | Cr_1ppm | Control | [Sum] 
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | OTU_1 | Bacteria | 0 | 0 | 100 | 100 | 1000 |
-| OTU_2 | Bacteria | 0 | 0 | 0 | 10 | 10 |
+| OTU_2 | Bacteria | 1 | 1 | 1 | 10 | 10 | 23 
+| OTU_3 | Eukaryota | 0 | 1 | 0 | 1 | 0 | 2 **==> OTU removed**
+| OTU_4 | Sloth | 0 | 0 | 0 | 0 | 1 | 1 **==> OTU removed**
