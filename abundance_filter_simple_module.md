@@ -74,10 +74,10 @@ Options
 
 Output table
 
-| OTU | Taxonomy| Hg_100ppm | Hg_1ppm | Cr_100ppm | Cr_1ppm | Control | [Sum] 
-| :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| OTU_1 | Bacteria | 0 | 0 | 100 | 100 | 1000 |
-| OTU_2 | Bacteria | 1 | 1 | 1 | 10 | 10 | 23 
-| OTU_3 | Eukaryota | 0 | 1 | 0 | 1 | 0 | 2
+| OTU | Taxonomy| Hg_100ppm | Hg_1ppm | Cr_100ppm | Cr_1ppm | Control | [Sum] |
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| OTU_1 | Bacteria | 0 | 0 | 100 | 100 | 1000 | 1200 |
+| OTU_2 | Bacteria | 1 | 1 | 1 | 10 | 10 | 23 |
+| OTU_3 | Eukaryota | 0 | 1 | 0 | 1 | 0 | 2 |
 | <td colspan=7>removed (do not appear in output file!!): |||||||
-| OTU_4 | Sloth | 0 | 0 | 0 | 0 | 1 | 1
+| OTU_4 | Sloth | 0 | 0 | 0 | 0 | 1 | 1 |
