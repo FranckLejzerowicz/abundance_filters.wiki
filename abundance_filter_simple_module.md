@@ -1,8 +1,11 @@
 # "Abundance filter simple" module
 
+This is a help page for a module of the **Amplicon analysis pipeline** written by Yoann Dufresne.
+The pipeline is available [here](https://github.com/yoann-dufresne/amplicon_pipeline), where it is explained [How to write a new module](https://github.com/yoann-dufresne/amplicon_pipeline/wiki/How-to-write-a-new-module) by yourself.
+
 ### Simplest abundance filter
 
-This module allows you to discard OTUs (or ISUs, or Taxa or any row) from a table passed as input based on their abundance in the table content.
+This module allows you to discard OTUs (or ISUs, or Taxa or any row) from a table passed as input based on OTUs abundances making the table body.
 It can perform _sample-wise_ or _dataset-wise_, by comparing the input table abundance values to the input threshold value in _each sample separately_ or _across all samples using the sum of abundances_, respectively.
 
 ### Module interactions
