@@ -63,7 +63,7 @@ Output table
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | OTU_1 | Bacteria | 0 | 0 | 100 | 100 | 1000 |
 | OTU_2 | Bacteria | 0 | 0 | 0 | 10 | 10 
-| removed (do not appear in output file!!): |||||||
+| <td colspan=7>removed (do not appear in output file!!): |||||||
 | OTU_3 | Eukaryota | 0 | 1 (removed) | 0 | 1 (removed) | 0 |
 | OTU_4 | Sloth | 0 | 0 | 0 | 0 | 1 (removed) |
 
@@ -79,5 +79,5 @@ Output table
 | OTU_1 | Bacteria | 0 | 0 | 100 | 100 | 1000 |
 | OTU_2 | Bacteria | 1 | 1 | 1 | 10 | 10 | 23 
 | OTU_3 | Eukaryota | 0 | 1 | 0 | 1 | 0 | 2
-| removed (do not appear in output file!!): |||||||
+| <td colspan=7>removed (do not appear in output file!!): |||||||
 | OTU_4 | Sloth | 0 | 0 | 0 | 0 | 1 | 1
