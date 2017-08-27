@@ -22,6 +22,7 @@ It can perform _sample-wise_ or _dataset-wise_, by comparing the input table abu
 
 ##### example 2
 
+| &nbsp; | &nbsp; | &nbsp; | &nbsp; | &nbsp; |
 | :---: | :---: | :---: | :---: | :---: |
 | 0 | 0 | 100 | 100 | 1000 |
 | 1 | 1 | 1 | 10 | 10 |
@@ -66,6 +67,13 @@ Using the table from [example 1](#example-1) and the following options, the foll
 | OTU | Taxonomy| Hg_100ppm | Hg_1ppm | Cr_100ppm | Cr_1ppm | Control |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 OTU_1 | Bacteria | 0 | 0 | 100 | 100 | 1000 |
-OTU_2 | Bacteria | 1 | 1 | 1 | 10 | 10 |  
-OTU_3 | Eukaryota | 0 | 1 | 0 | 1 | 0 |  
-OTU_4 | Sloth | 0 | 0 | 0 | 0 | 1 |  
+OTU_2 | Bacteria | 0 | 0 | 0 | 10 | 10 |  
+
+**Options** 
+
+* ```Abundance threshold``` => 1
+* ```Apply across samples``` => activated
+* ```Regex to select samples by name``` => Hg
+
+**Output table** 
+
