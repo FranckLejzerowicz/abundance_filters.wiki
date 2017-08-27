@@ -22,11 +22,13 @@ It can perform _sample-wise_ or _dataset-wise_, by comparing the input table abu
 
 #### Outputs
 
-By default, the output table name will be the input table name appended with labels indicating the filtering parameters. The output file name can be changed by the user.
-Conversly, the output statistics file name will be the output table name appended with a ```_stats.tsv``` extension. The statistics output file name can not be changed by the user for file traceability reason.
-
 * Filtered output table: The table will be in the same format as the input table, except if no header line with sample names was present. In this case, a header line will be added to name samples starting by ```Sample#1```. Filtered OTUs that did not reach th abunadnce threshold do not appear in the output table with zero counts.
-* Descriptive statistics about filtering:
+
+By default, the output table name will be the input table name appended with labels indicating the filtering parameters. The output file name can be changed by the user.
+
+* Descriptive statistics about filtering: Report about the **Entries kept by filter**, **Entries removed by filter** (with **Entries** being e.g. the OTUs), **Reads kept by filter**, **Reads removed by filter** (with **Reads** being the abundances in the ztavbke body). A table is also provided witgh the same information but detailed for each sample.
+
+Conversly, the output statistics file name will be the output table name appended with a ```_stats.tsv``` extension. The statistics output file name can not be changed by the user for file traceability reason.
 
 #### Options
 * **Abundance threshold**: minimum exclusive abundance that an OTU should have to be kept in the output table _(default = 1)_.
