@@ -35,8 +35,8 @@ By default, the output table name will be the input table name appended with lab
 #### Options
 
 * Choice of samples on which to perform the abundance filtering using:
-...* **Regular expressions**: one or more regular expression(s) that would match a sample. Samples can be selected by multiple regular expressions.
-...* **Sample indices**: one or more index that would indicate a sample in the list of columns of the input table, starting from 1.
+	* **Regular expressions**: one or more regular expression(s) that would match a sample. Samples can be selected by multiple regular expressions.
+	* **Sample indices**: one or more index that would indicate a sample in the list of columns of the input table, starting from 1.
 * **Abundance threshold**: minimum exclusive abundance that an OTU should have to be kept in the output table _(default = 1)_.
 * **Minimum percent of samples**: minimum percentage of the selecgted samples within which (or across which) an OTU has to be abundant enough _(default = 100; i.e. all selected samples)_.
 * **Apply across samples**: performs dataset-wise filtering, where each OTU is removed from the dataset if the sum of its abundances across the columns corresponding to the selected samples do not reach the threshold.
@@ -47,7 +47,7 @@ By default, sample-wise filtering is applied, where each OTU is removed from a s
 * **Apply filter only on selected samples**: The OTUs will be filtered only from the samples under selection _(default: activated)_.
 * **Output table only selected samples**: The output table will only contain the columns corresponding to the samples under selection _(default: activated)_.
 
-If **Apply filter only on selected samples** is activated and **Output table only selected samples** is not activated, the output table will contain all input samples but the samples not matches by regex search of indexing will be unchanged.
+For example, if **Apply filter only on selected samples** is activated and **Output table only selected samples** is not activated, the output table will contain all input samples but the samples not matches by regex search of indexing will be unchanged.
 
 ##### Input table formatting options
 
