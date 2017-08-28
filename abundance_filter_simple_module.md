@@ -14,7 +14,7 @@ It can perform _sample-wise_ or _dataset-wise_, by comparing the input table abu
 
 #### Input
 
-* Tab-separated file containing a matrix of floating or interger numbers. The table may or may not contain a header line with samples names and/or OTU-specific information (see [below](#input-table-formatting-options)).
+* **OTU table file**: Tab-separated file containing a matrix of floating or interger numbers. The table may or may not contain a header line with samples names and/or OTU-specific information (see [below](#input-table-formatting-options)).
 
 ##### example
 
@@ -40,7 +40,7 @@ By default, the output table name will be the input table name appended with lab
 By default, sample-wise filtering is applied, where each OTU is removed from a sample if it does not reach the threshold in that sample. Corresponds to option ```--sum``` in the [stand alone version](https://github.com/FranckLejzerowicz/abundance_filters)
 
 ##### Additional options
-* **Regex to select samples by name**: More than one regulart expression can be used and all samples matching at least one of the regex will be selected. For mutliple regex selection, spearated the regex entries using a simple space.
+* **Regex to select samples by name**: More than one regular expression can be used and all samples matching at least one of the regex will be selected. For mutliple regex selection, spearated the regex entries using a simple space.
 
 ##### Input table formatting options
 

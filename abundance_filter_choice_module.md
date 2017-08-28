@@ -13,7 +13,7 @@ This module allows you to discard OTUs (or ISUs, or Taxa or any row) from a tabl
 
 #### Input
 
-* Tab-separated file containing a matrix of floating or interger numbers. The table may or may not contain a header line with samples names and/or OTU-specific information (see [below](#input-table-formatting-options)).
+* **OTU table file**: Tab-separated file containing a matrix of floating or interger numbers. The table may or may not contain a header line with samples names and/or OTU-specific information (see [below](#input-table-formatting-options)).
 
 ##### example
 
