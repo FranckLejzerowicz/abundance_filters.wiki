@@ -1,11 +1,11 @@
-# "Abundance filter occurrence" module
+# "Abundance filter choices" module
 
 This is a help page for a module of the **Amplicon analysis pipeline** written by Yoann Dufresne at the [University of Geneva](https://genev.unige.ch/research/laboratory/Jan-Pawlowski)
 The pipeline is available [here](https://github.com/yoann-dufresne/amplicon_pipeline), where it is explained [How to write a new module](https://github.com/yoann-dufresne/amplicon_pipeline/wiki/How-to-write-a-new-module) by yourself.
 
 [[images/choices.png]]
 
-### Occurrence-based abundance filter
+### Choices-based abundance filter
 
 This module allows you to discard OTUs (or ISUs, or Taxa or any row) from a table passed as input based on their abundances in a subset of samples selected by user.
 
