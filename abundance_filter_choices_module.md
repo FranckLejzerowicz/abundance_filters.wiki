@@ -1,11 +1,11 @@
-# "Abundance filter choices" module
+# "Abundance filter choice" module
 
 This is a help page for a module of the **Amplicon analysis pipeline** written by Yoann Dufresne at the [University of Geneva](https://genev.unige.ch/research/laboratory/Jan-Pawlowski)
 The pipeline is available [here](https://github.com/yoann-dufresne/amplicon_pipeline), where it is explained [How to write a new module](https://github.com/yoann-dufresne/amplicon_pipeline/wiki/How-to-write-a-new-module) by yourself.
 
 [[images/choices.png]]
 
-### Choices-based abundance filter
+### Choice-based abundance filter
 
 This module allows you to discard OTUs (or ISUs, or Taxa or any row) from a table passed as input based on their abundances in a subset of samples selected by user.
 
@@ -34,7 +34,7 @@ By default, the output table name will be the input table name appended with lab
 
 #### Options
 
-* Choice of samples on which to perform the abundance filtering using:
+* _Choice of samples on which to perform the abundance filtering using_:
 	* **Regular expressions**: one or more regular expression(s) that would match a sample. Samples can be selected by multiple regular expressions.
 	* **Sample indices**: one or more index that would indicate a sample in the list of columns of the input table, starting from 1.
 * **Abundance threshold**: minimum exclusive abundance that an OTU should have to be kept in the output table _(default = 1)_.
